@@ -1,0 +1,28 @@
+[ {
+        "id": 0,
+        "name": "Alle"
+    },
+    {
+        "id": 1,
+        "name": "Beck's"
+    },
+    {
+        "id": 2,
+        "name": "Alkoholfrei"
+    },
+    {
+        "id": 3,
+        "name": "Limonaden & Sekt"
+    },
+    {
+        "id": 4,
+        "name": "Cocktails"
+    },
+    {
+        "id": 5,
+        "name": "Snacks"
+    },
+    {
+        "id": 6,
+        "name": "Pfand"
+    }]
